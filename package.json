@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
-    "fast-cache-planted": "^5.2.0"
+    "fast-cache-planted": "6.0.0"
   }
 }
